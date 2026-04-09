@@ -105,7 +105,8 @@
                                 <resource>
                                     <directory>${basedir}</directory>
                                     <excludes>
-                                        <exclude>.docz/**</exclude>
+                                        <exclude>.docusaurus/**</exclude>
+                                        <exclude>build/**</exclude>
                                         <exclude>node_modules/**</exclude>
                                         <exclude>target/**</exclude>
                                     </excludes>
